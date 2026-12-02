@@ -1,5 +1,5 @@
 {
-  "originHash" : "89628c1fde3d6f1f88cefbc86a51960fdaccaabb348d01deccb4b78ac42fa639",
+  "originHash" : "df9cbe576907315d3bceca1d5661e1aac70f000e8bedadc9998a229cfcbe4588",
   "pins" : [
     {
       "identity" : "abseil-cpp-binary",
@@ -8,15 +8,6 @@
       "state" : {
         "revision" : "bbe8b69694d7873315fd3a4ad41efe043e1c07c5",
         "version" : "1.2024072200.0"
-      }
-    },
-    {
-      "identity" : "adaptysdk-ios",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/adaptyteam/AdaptySDK-iOS.git",
-      "state" : {
-        "revision" : "32835d5fe186f3355d844241a5f74dd0cdacbb5c",
-        "version" : "3.12.1"
       }
     },
     {
@@ -53,6 +44,15 @@
       "state" : {
         "revision" : "61b85103a1aeed8218f17c794687781505fbbef5",
         "version" : "11.2.0"
+      }
+    },
+    {
+      "identity" : "apphudsdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apphud/ApphudSDK.git",
+      "state" : {
+        "revision" : "f6fc527dd8b2bc6ea21dcad8525cae865c80972f",
+        "version" : "4.0.2"
       }
     },
     {

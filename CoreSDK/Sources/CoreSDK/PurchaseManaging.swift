@@ -6,7 +6,7 @@
 //
 
 import Foundation
-import Adapty
+import ApphudSDK
 
 public protocol PurchaseManaging: AnyObject, ObservableObject {
 
@@ -21,9 +21,9 @@ public protocol PurchaseManaging: AnyObject, ObservableObject {
     @MainActor func checkPurchases() async
     func requestReview()
 
-    @MainActor func subscribe(product: AdaptyPaywallProduct) async
+    @MainActor func subscribe(product: ApphudProduct) async
 
-    func buyLifetime(product: AdaptyPaywallProduct) async
+    func buyLifetime(product: ApphudProduct) async
 
     @MainActor func loadInfo() async
     @MainActor func restore() async

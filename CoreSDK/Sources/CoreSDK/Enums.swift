@@ -6,7 +6,7 @@
 //
 
 import Foundation
-import Adapty
+import ApphudSDK
 
 public enum PaywallSetup: Int {
     case enabled  = 0
@@ -27,9 +27,9 @@ public enum PricePeriod {
 
 public struct PaywallData: Identifiable {
     
-    public var weeklyProduct: AdaptyPaywallProduct?
-    public var monthlyProduct: AdaptyPaywallProduct?
-    public var annualProduct: AdaptyPaywallProduct
+    public var weeklyProduct: ApphudProduct?
+    public var monthlyProduct: ApphudProduct?
+    public var annualProduct: ApphudProduct?
 
     public let id: UUID = UUID()
 }
